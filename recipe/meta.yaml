@@ -1,5 +1,5 @@
 {% set name = "spectrafit" %}
-{% set version = "1.5.1" %}
+{% set version = "1.5.3" %}
 {% set python_min = "3.9" %}
 {% set python_max = "3.13" %}
 
@@ -8,8 +8,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/spectrafit-{{ version }}.tar.gz
-  sha256: 453ca709ab1ee22e5fc83fea14cb5fb067d0e3bc9f4adc30f824b11a28cb89b5
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/spectrafit-{{ version }}.tar.gz
+  sha256: 21eb20d65061b640ec908ff126f276036dee307faf58e57690d3d538c79bf2b7
 
 build:
   number: 0
